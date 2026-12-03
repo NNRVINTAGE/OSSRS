@@ -28,7 +28,7 @@ apply_cyberpunk_theme("CORE_DASHBOARD // 00")
 
 # App Header
 render_hud_header(
-    title="✍️ One-Shot Offline Signature Recognition System",
+    title="One-Shot Offline Signature Recognition System",
     subtitle="Course Project: Digital Image Processing (Pengolahan Citra Digital) | Classical Machine Learning & Computer Vision",
     sys_code="SYS.CORE // OSSRS-HUD",
     status_tag="ONE-SHOT BIOMETRIC PROTOCOL",

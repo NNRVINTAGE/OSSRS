@@ -20,7 +20,7 @@ st.set_page_config(
 apply_cyberpunk_theme("EVAL_BENCH // 04")
 
 render_hud_header(
-    title="📊 Model Evaluation & Experimental Results",
+    title="Model Evaluation & Experimental Results",
     subtitle="Comprehensive empirical evaluation across 6 experimental configurations (E1 - E6) using writer-disjoint splits and the CEDAR Signature Dataset (55 writers, 2,640 genuine and forged signatures).",
     sys_code="MOD.EVAL // 04",
     status_tag="CEDAR BENCHMARK // 55 WRITERS",
@@ -30,7 +30,7 @@ json_path = EXPERIMENT_RESULTS_DIR / "experiment_metrics.json"
 
 if not json_path.exists():
     st.info(
-        "⏳ Experiments are running or metrics file not found yet. Please refresh shortly."
+        "Experiments are running or metrics file not found yet. Please refresh shortly."
     )
     st.stop()
 
@@ -42,7 +42,7 @@ best_model_key = "E5" if "E5" in metrics else list(metrics.keys())[0]
 best = metrics[best_model_key]
 
 render_section_header(
-    "CHAMPION.ARCH // 01", f"🏆 Best Validated Architecture: {best['name']}"
+    "CHAMPION.ARCH // 01", f"Best Validated Architecture: {best['name']}"
 )
 
 m_col1, m_col2, m_col3, m_col4, m_col5, m_col6 = st.columns(6)

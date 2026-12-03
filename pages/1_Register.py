@@ -28,7 +28,7 @@ st.set_page_config(
 apply_cyberpunk_theme("ENROLL_NODE // 01")
 
 render_hud_header(
-    title="➕ Register Signature Template (One-Shot Enrollment)",
+    title="Register Signature Template (One-Shot Enrollment)",
     subtitle="Enroll a user into the offline signature recognition system. Under the One-Shot Registration constraint, exactly one genuine signature template is registered per user.",
     sys_code="MOD.ENROLL // 01",
     status_tag="1-TEMPLATE BIOMETRIC LOCK",
@@ -180,14 +180,14 @@ with col_right:
 
 # Section: Currently Registered Users
 st.divider()
-render_section_header("BIO.VAULT // 03", "👥 Currently Registered Users")
+render_section_header("REGISTERED", "Currently Registered Users")
 registered = get_all_registered_templates()
 
 if registered:
     st.markdown(
         f"""
         <div style="font-family:'Share Tech Mono',monospace; font-size:0.86rem; color:#00F0FF; margin-bottom:14px;">
-            ACTIVE BIOMETRIC VAULT // TOTAL ENROLLED TEMPLATES: <strong>{len(registered)}</strong> (RECOMMENDED: 3–10 USERS)
+            ATOTAL ENROLLED TEMPLATES: <strong>{len(registered)}</strong> (RECOMMENDED: 3–10 USERS)
         </div>
         """,
         unsafe_allow_html=True,

@@ -46,7 +46,7 @@ registered = get_all_registered_templates()
 
 if not registered:
     st.warning(
-        "⚠️ No users are currently registered in the system. Please visit the **Register** page to enroll users first."
+        "No users are currently registered in the system. Please visit the **Register** page to enroll users first."
     )
     if st.button("Go to Register Page"):
         st.switch_page("pages/1_Register.py")
